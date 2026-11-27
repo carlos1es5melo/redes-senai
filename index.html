@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redes de Computadores</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+  <div class="site">
+    <header>
+      <button class="logo" onclick="mostrarPagina('inicio')">REDES</button>
+
+      <nav>
+        <div class="caixa-menu">
+          <button class="botao-menu" onclick="alternarMenu()">Sobre ▾</button>
+          <ul class="lista-menu" id="menuSobre">
+            <li><button onclick="mostrarPagina('inicio')"><span class="bolinha-icone">R</span> Início</button></li>
+            <li><button onclick="mostrarPagina('projeto')"><span class="bolinha-icone">R</span> Redes no
+                cotidiano</button></li>
+          </ul>
+        </div>
+        <div class="caixa-menu">
+          <button class="botao-menu" onclick="alternarMenuConteudo()">Conteúdo ▾</button>
+          <ul class="lista-menu" id="menuConteudo">
+            <li><button onclick="mostrarPagina('fundamentos')"><span class="bolinha-icone">F</span> Fundamentos</button>
+            </li>
+            <li><button onclick="mostrarPagina('enderecamento')"><span class="bolinha-icone">IP</span>
+                Endereçamento</button></li>
+            <li><button onclick="mostrarPagina('cidr')"><span class="bolinha-icone">/</span> CIDR</button>
+            </li>
+            <li><button onclick="mostrarPagina('construcao')"><span class="bolinha-icone">C</span> Construindo uma
+                rede</button></li>
+            <li><button onclick="mostrarPagina('planejamento')"><span class="bolinha-icone">P</span> Planejamento e
+                testes</button></li>
+            <li><button onclick="mostrarPagina('redes-industriais')"><span class="bolinha-icone">RI</span> Redes
+                industriais e colaborativas</button></li>
+            <li><button onclick="mostrarPagina('seguranca')"><span class="bolinha-icone">S</span> Segurança</button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <button class="botao-hamburguer" onclick="alternarMenuMobile()" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <ul class="menu-mobile" id="menuMobile">
+      <li class="menu-mobile-separador">Sobre</li>
+      <li><button onclick="mostrarPagina('inicio')">Início</button></li>
+      <li><button onclick="mostrarPagina('projeto')">Redes no cotidiano</button></li>
+      <li class="menu-mobile-separador">Conteúdo</li>
+      <li><button onclick="mostrarPagina('fundamentos')">Fundamentos</button></li>
+      <li><button onclick="mostrarPagina('enderecamento')">Endereçamento</button></li>
+      <li><button onclick="mostrarPagina('cidr')">CIDR</button></li>
+      <li><button onclick="mostrarPagina('construcao')">Construindo uma rede</button></li>
+      <li><button onclick="mostrarPagina('planejamento')">Planejamento e testes</button></li>
+      <li><button onclick="mostrarPagina('redes-industriais')">Redes industriais e colaborativas</button></li>
+      <li><button onclick="mostrarPagina('seguranca')">Segurança</button></li>
+    </ul>
+
+    <main>
+      <section class="pagina ativa" id="inicio">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>◎</span>
+            <p>DISPOSITIVOS<br>CONECTADOS</p>
+          </div>
+        </div>
+
+        <div class="coluna-texto">
+          <h1>
+            <span class="linha-azul">Redes de</span>
+            <span class="linha-cinza">Computadores</span>
+          </h1>
+          <p>As redes de computadores permitem que dispositivos se comuniquem e compartilhem informações.</p>
+          <p>Elas estão presentes em residências, empresas, escolas e serviços públicos, conectando pessoas,
+            equipamentos e sistemas.</p>
+          <ul class="tags">
+            <li>Conexão</li>
+            <li>Comunicação</li>
+            <li>Tecnologia</li>
+          </ul>
+          <button class="botao-acao" onclick="mostrarPagina('fundamentos')">Ver fundamentos</button>
+        </div>
+
+        <div class="bloco-extra">
+          <div class="grade-extra">
+            <div class="item-extra">
+              <h3>O que é uma rede?</h3>
+              <p>É um conjunto de dispositivos conectados para trocar dados e compartilhar recursos, como arquivos,
+                impressoras e acesso à internet.</p>
+            </div>
+            <div class="item-extra">
+              <h3>Onde encontramos</h3>
+              <p>Redes estão em residências, empresas, escolas e instituições, conectando computadores, celulares,
+                servidores e outros equipamentos.</p>
+            </div>
+            <div class="item-extra">
+              <h3>Como os dados circulam</h3>
+              <p>Protocolos e equipamentos organizam o envio de informações entre dispositivos e redes diferentes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pagina" id="projeto">
+        <div class="coluna-texto texto-largo">
+          <h1><span class="linha-azul">Redes no</span><span class="linha-cinza">cotidiano</span></h1>
+          <p>Uma rede de computadores conecta dispositivos para que eles troquem informações e compartilhem recursos.
+            Essa comunicação pode acontecer por cabos ou por conexões sem fio.</p>
+          <p>O acesso à internet, as chamadas de vídeo, os serviços em nuvem e os sistemas de empresas dependem de
+            redes.
+            Em cada caso, equipamentos e protocolos encaminham os dados até o destino.</p>
+        </div>
+        <div class="bloco-simples">
+          <h2>Redes em diferentes ambientes</h2>
+          <p>Em uma residência, a rede conecta celulares, computadores, televisores e outros dispositivos ao roteador.
+            Em uma empresa ou escola, switches e pontos de acesso podem conectar muitos equipamentos e distribuir o
+            tráfego entre setores.</p>
+          <p>Na internet, redes menores se interligam em uma infraestrutura mundial. Roteadores encaminham os pacotes
+            entre essas redes até que cheguem ao servidor ou dispositivo solicitado.</p>
+        </div>
+      </section>
+
+      <section class="pagina" id="fundamentos">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>01</span>
+            <p>FUNDAMENTOS<br>DE REDES</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
+          <h1><span class="linha-azul">Fundamentos</span><span class="linha-cinza">de redes</span></h1>
+          <p>Os fundamentos explicam como os dados são organizados, enviados e recebidos entre dispositivos.</p>
+          <p>Modelos, protocolos e equipamentos trabalham juntos para tornar possível a comunicação em uma rede.</p>
+          <ul class="tags">
+            <li>Modelos</li>
+            <li>Protocolos</li>
+            <li>Equipamentos</li>
+          </ul>
+        </div>
+        <div class="bloco-simples">
+          <h2>Como os dispositivos conversam?</h2>
+          <p>Quando você abre uma página da internet, várias partes da rede trabalham juntas. Os modelos OSI e TCP/IP
+            organizam essa comunicação em camadas. Assim, cada parte tem uma função e os equipamentos conseguem
+            interpretar os dados.</p>
+          <h3>Protocolos e equipamentos</h3>
+          <p>O TCP ajuda a entregar os dados corretamente e o IP encaminha os pacotes até o destino. HTTP e HTTPS são
+            usados na web; DNS encontra o endereço de um domínio; DHCP fornece configurações automaticamente.</p>
+          <p>Na rede local, o switch conecta equipamentos. O roteador encaminha dados entre redes, o modem adapta o
+            sinal do provedor, o access point oferece Wi-Fi e o firewall controla o tráfego conforme regras.</p>
+          <h3>Meios físicos e números</h3>
+          <p>Os dados podem passar por cabos de par trançado, coaxiais ou fibra óptica. Internamente, computadores
+            trabalham com números binários. Decimal, octal e hexadecimal também são usados para representar valores
+            digitais e endereços.</p>
+          <h3>Comunicação e tipos de rede</h3>
+          <p>O TCP oferece entrega confiável; o UDP tem menos sobrecarga e pode ser útil em chamadas de vídeo e jogos.
+            PAN, LAN, WLAN, MAN e WAN descrevem redes de diferentes alcances. Uma VPN cria uma conexão privada virtual
+            sobre outra rede.</p>
+          <p>Essas tecnologias funcionam em conjunto: os meios transportam os sinais, os equipamentos encaminham os
+            dados e os protocolos definem como os dispositivos se comunicam.</p>
+        </div>
+      </section>
+
+      <section class="pagina" id="enderecamento">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>IP</span>
+            <p>ENDEREÇOS<br>DE REDE</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
+          <h1><span class="linha-azul">Endereçamento</span><span class="linha-cinza">IPv4 e IPv6</span></h1>
+          <p>Endereços identificam dispositivos e permitem encaminhar os dados até o destino correto.</p>
+          <p>Máscara de sub-rede, gateway padrão e DNS ajudam a organizar a comunicação dentro e fora da rede local.</p>
+          <ul class="tags">
+            <li>IP</li>
+            <li>Sub-redes</li>
+            <li>IPv6</li>
+          </ul>
+        </div>
+        <div class="bloco-simples">
+          <h2>IP, MAC e os caminhos da rede</h2>
+          <p>O endereço IP identifica logicamente um dispositivo. Já o endereço MAC identifica a interface que participa
+            da comunicação na rede local. A máscara de sub-rede separa os bits da rede dos bits dos dispositivos; o
+            gateway padrão encaminha o tráfego para outras redes e o DNS traduz nomes de domínio.</p>
+          <h3>IPv4: o formato mais conhecido</h3>
+          <p>O IPv4 possui 32 bits e costuma ser escrito em quatro números entre 0 e 255. Por exemplo:
+            <code>192.168.1.10</code>. Há endereços públicos, usados na internet, e privados, reservados para redes
+            internas. Como os endereços são limitados, uma rede pode ser dividida em sub-redes.
+          </p>
+          <h3>Para que servem as sub-redes?</h3>
+          <p>A máscara determina qual parte do endereço identifica a rede e qual parte identifica cada dispositivo.
+            Dividir uma rede em segmentos menores ajuda na organização e no uso dos endereços disponíveis.</p>
+          <h3>IPv6: mais endereços disponíveis</h3>
+          <p>O IPv6 usa 128 bits escritos em hexadecimal, oferecendo um espaço de endereços muito maior. Ele também
+            permite recursos como a autoconfiguração de endereços.</p>
+        </div>
+      </section>
+
+      <section class="pagina" id="construcao">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>02</span>
+            <p>CONSTRUINDO<br>UMA REDE</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
+          <h1><span class="linha-azul">Construindo</span><span class="linha-cinza">uma rede</span></h1>
+          <p>Para montar uma rede, é preciso escolher como os dispositivos serão conectados e configurar os
+            equipamentos.</p>
+          <p>Depois da instalação, testes ajudam a confirmar que os dispositivos estão se comunicando corretamente.</p>
+          <ul class="tags">
+            <li>Topologia</li>
+            <li>Switch</li>
+            <li>Roteador</li>
+          </ul>
+        </div>
+        <div class="bloco-simples">
+          <h2>Escolha uma topologia</h2>
+          <p>Topologia é a forma como os dispositivos são ligados. Existem modelos em estrela, barramento, anel, malha
+            e árvore. A estrela é comum em redes locais: cada equipamento se conecta a um ponto central, normalmente
+            um switch, facilitando a manutenção.</p>
+          <h3>Configurando um switch Cisco</h3>
+          <p>Uma configuração básica pode definir o nome do equipamento, senhas administrativas, um IP de gerenciamento
+            e o gateway padrão. Os comandos abaixo são exemplos de acesso e consulta:</p>
+          <pre class="comandos">
+            <code>
+            enable
+            configure terminal
+            hostname SW-01
+            show running-config
+            show vlan brief
+            </code>
+          </pre>
+          <p>Depois de configurar, salve as alterações para que não sejam perdidas quando o equipamento reiniciar.</p>
+          <h3>Configurando um roteador</h3>
+          <p>No roteador, selecione a interface, configure o endereço IP e ative-a. Rotas estáticas ou protocolos
+            dinâmicos permitem encaminhar dados para outras redes.</p>
+          <pre class="comandos">
+            <code>
+              show ip route
+              show ip interface brief
+              interface gigabitEthernet 0/0
+              ip address 192.168.1.1 255.255.255.0
+              no shutdown
+            </code>
+          </pre>
+        </div>
+      </section>
+
+      <section class="pagina" id="planejamento">
+        <div class="coluna-texto texto-largo">
+          <h1><span class="linha-azul">Planejamento</span><span class="linha-cinza">e testes</span></h1>
+          <p>Antes de instalar uma rede, descubra quantas pessoas e dispositivos vão utilizá-la. Depois, escolha os
+            equipamentos, a topologia e uma faixa de endereços que possa atender às necessidades do local.</p>
+        </div>
+        <div class="bloco-simples">
+          <h2>Um roteiro para resolver falhas</h2>
+          <p>O troubleshooting é uma sequência de investigação. Evite trocar várias configurações ao mesmo tempo:
+            observe os sintomas, teste uma hipótese e anote o resultado.</p>
+          <ol class="lista-texto passos-texto">
+            <li>Identifique o que não está funcionando e quando o problema começou.</li>
+            <li>Confira cabos, energia e luzes dos equipamentos.</li>
+            <li>Verifique as configurações com <code>ipconfig</code> e teste o acesso com <code>ping</code>.</li>
+            <li>Use <code>tracert</code> para observar o caminho ou <code>nslookup</code> para verificar o DNS.</li>
+            <li>Aplique uma correção, teste novamente e registre o que foi feito.</li>
+          </ol>
+          <h3>Começar pequeno e preparar o crescimento</h3>
+          <p>Uma rede pequena pode começar com computadores, cabos, um switch e um roteador. Atribua endereços
+            compatíveis e teste a comunicação entre os dispositivos. Para crescer, planeje sub-redes e VLANs, escolha
+            equipamentos com capacidade adequada e considere conexões redundantes.</p>
+          <p>A documentação deve reunir equipamentos, endereços IP, configurações e conexões. Ela facilita a manutenção
+            e ajuda outra pessoa a entender como a rede foi montada.</p>
+          <h3>Testes depois da configuração</h3>
+          <p>Após uma alteração, ferramentas como <code>ping</code>, <code>tracert</code> e <code>nslookup</code>
+            ajudam a verificar a conexão, o caminho dos dados e a resolução de nomes.</p>
+        </div>
+      </section>
+
+      <section class="pagina" id="seguranca">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>✓</span>
+            <p>SEGURANÇA<br>DE REDE</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
+          <h1><span class="linha-azul">Segurança</span><span class="linha-cinza">de rede</span></h1>
+          <p>A segurança protege informações, equipamentos e sistemas contra ameaças e acessos não autorizados.</p>
+          <p>Boas práticas ajudam a manter os dados protegidos e os serviços funcionando.</p>
+          <ul class="tags">
+            <li>Confidencialidade</li>
+            <li>Integridade</li>
+            <li>Disponibilidade</li>
+          </ul>
+        </div>
+        <div class="bloco-simples">
+          <h2>Três objetivos da segurança</h2>
+          <p>A segurança de redes busca proteger informações, equipamentos e serviços contra ameaças e acessos não
+            autorizados. Ela costuma ser explicada por três princípios:</p>
+          <ul class="lista-texto">
+            <li><strong>Confidencialidade:</strong> somente pessoas autorizadas acessam os dados.</li>
+            <li><strong>Integridade:</strong> as informações permanecem corretas e não são alteradas sem autorização.
+            </li>
+            <li><strong>Disponibilidade:</strong> sistemas e dados podem ser acessados quando são necessários.</li>
+          </ul>
+          <h3>Cuidados que ajudam a proteger a rede</h3>
+          <p>Use senhas fortes e autenticação multifator, mantenha sistemas atualizados e controle quem pode acessar
+            cada recurso. Firewalls ajudam a filtrar conexões; criptografia protege os dados; antivírus pode detectar
+            programas maliciosos.</p>
+          <p>Uma rede segura também precisa ser acompanhada e documentada. Assim, fica mais fácil perceber mudanças,
+            investigar falhas e manter os serviços funcionando.</p>
+          <h3>Para concluir</h3>
+          <p>Planejamento, configuração correta, testes e medidas de segurança trabalham juntos para criar redes
+            eficientes e confiáveis. Esses princípios estão presentes em redes domésticas, empresariais e industriais.
+          </p>
+        </div>
+      </section>
+
+      <section class="pagina" id="cidr">
+        <div class="coluna-texto texto-largo">
+          <h1><span class="linha-azul">CIDR</span><span class="linha-cinza">Endereçamento sem classes</span></h1>
+          <p>CIDR (Classless Inter-Domain Routing) representa redes IPv4 usando um prefixo. Essa notação permite
+            definir redes de tamanhos diferentes, sem depender somente das antigas classes fixas de endereços.</p>
+        </div>
+        <div class="bloco-simples">
+          <h2>Como interpretar um prefixo</h2>
+          <p>Em <code>192.168.1.0/24</code>, o número <code>/24</code> informa que os primeiros 24 bits identificam
+            a rede. Esse prefixo corresponde à máscara <code>255.255.255.0</code>.</p>
+          <p>Os bits restantes podem identificar os endereços dentro daquela rede. Com prefixos menores, mais
+            endereços ficam disponíveis; com prefixos maiores, a rede comporta menos dispositivos.</p>
+          <h3>Uso do CIDR</h3>
+          <p>A notação CIDR facilita a organização de endereços, a divisão de redes em sub-redes e o anúncio de rotas.
+            Ela é usada tanto em redes locais quanto no roteamento da internet.</p>
+        </div>
+      </section>
+
+      <section class="pagina" id="redes-industriais">
+        <div class="coluna-texto texto-largo">
+          <h1><span class="linha-azul">Redes industriais</span><span class="linha-cinza">e colaborativas</span></h1>
+          <p>As redes industriais são utilizadas em ambientes de produção e automação para conectar máquinas,
+            sensores, controladores lógicos programáveis (CLPs) e sistemas de supervisão. Elas permitem monitorar e
+            controlar processos em tempo real, contribuindo para a produtividade, a segurança e a eficiência
+            operacional.</p>
+        </div>
+        <div class="bloco-simples">
+          <h2>Comunicação na indústria</h2>
+          <p>Entre os protocolos utilizados em redes industriais estão Modbus, PROFINET e EtherNet/IP. Eles permitem
+            que equipamentos diferentes troquem informações para acompanhar e controlar processos de produção.</p>
+          <h3>Redes colaborativas</h3>
+          <p>Redes colaborativas possibilitam a comunicação, o compartilhamento de informações e a realização de
+            atividades conjuntas entre usuários, equipes e sistemas.</p>
+          <h3>Integração e Indústria 4.0</h3>
+          <p>A integração entre redes industriais e colaborativas contribui para a transformação digital das empresas.
+            Ela facilita a tomada de decisões, a automação de processos e o desenvolvimento da Indústria 4.0.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>Redes de computadores | Comunicação e tecnologia</footer>
+  </div>
+</body>
+
+</html>
