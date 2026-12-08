@@ -108,7 +108,12 @@
       </section>
 
       <section class="pagina" id="projeto">
-        <div class="coluna-texto texto-largo">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>Wi-Fi</span>
+            <p>REDES NO<br>COTIDIANO</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
           <h1><span class="linha-azul">Redes no</span><span class="linha-cinza">cotidiano</span></h1>
           <p>Uma rede de computadores conecta dispositivos para que eles troquem informações e compartilhem recursos.
             Essa comunicação pode acontecer por cabos ou por conexões sem fio.</p>
@@ -251,7 +256,12 @@
       </section>
 
       <section class="pagina" id="planejamento">
-        <div class="coluna-texto texto-largo">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>✓</span>
+            <p>PLANEJAMENTO<br>E TESTES</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
           <h1><span class="linha-azul">Planejamento</span><span class="linha-cinza">e testes</span></h1>
           <p>Antes de instalar uma rede, descubra quantas pessoas e dispositivos vão utilizá-la. Depois, escolha os
             equipamentos, a topologia e uma faixa de endereços que possa atender às necessidades do local.</p>
@@ -334,10 +344,24 @@
           <p>A notação CIDR facilita a organização de endereços, a divisão de redes em sub-redes e o anúncio de rotas.
             Ela é usada tanto em redes locais quanto no roteamento da internet.</p>
         </div>
+        <div class="bloco-simples">
+          <h2>Conversões de IP</h2>
+          <p>Digite um endereço <code>IP</code> para converter para binário e hexadecímal</p>
+          <form>
+            <input type="text" id="ip" placeholder="Digite aqui - Exemplo : 192.168.1.0">
+            <button id="btn_converter">Converter</button>
+          </form>
+          <div id="resultado"></div>
+        </div>
       </section>
 
       <section class="pagina" id="redes-industriais">
-        <div class="coluna-texto texto-largo">
+        <div class="coluna-imagem">
+          <div class="ilustracao-rede"><span>IoT</span>
+            <p>REDES<br>INDUSTRIAIS</p>
+          </div>
+        </div>
+        <div class="coluna-texto">
           <h1><span class="linha-azul">Redes industriais</span><span class="linha-cinza">e colaborativas</span></h1>
           <p>As redes industriais são utilizadas em ambientes de produção e automação para conectar máquinas,
             sensores, controladores lógicos programáveis (CLPs) e sistemas de supervisão. Elas permitem monitorar e
